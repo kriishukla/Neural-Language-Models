@@ -1,4 +1,4 @@
-# Assignment 1: Language Modeling and Tokenization
+# Language Modeling and Tokenization
 
 ## Overview
 This assignment covers fundamental NLP techniques including tokenization, word embeddings, and neural language models.
